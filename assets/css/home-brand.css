@@ -61,7 +61,7 @@
   padding-block: clamp(36px, 4.2vw, 52px);
 }
 
-.home-page :is(#home-research, #home-news) {
+.home-page main > .rise-section:not(.rise-soft) {
   background-color: #fff;
 }
 
