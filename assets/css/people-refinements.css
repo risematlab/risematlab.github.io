@@ -153,6 +153,12 @@
   background: transparent;
 }
 
+.person-card-portrait .jessie-photo {
+  max-width: 220px;
+  margin-inline: auto;
+  object-position: center;
+}
+
 .lauren-photo,
 #alumni .person-photo {
   object-fit: contain;

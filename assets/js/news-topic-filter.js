@@ -3,7 +3,7 @@
   const topics = [
     { key: 'research', label: 'Research', ids: [1, 4, 7, 10, 11, 12, 14, 15, 16, 17, 22, 26, 27, 28, 29, 34, 37, 40, 43, 47] },
     { key: 'publication', label: 'Publication', ids: [10, 11, 12, 14, 15, 16, 22, 26, 27, 28, 36, 37, 40, 43, 47] },
-    { key: 'team', label: 'Team', ids: [3, 8, 9, 23, 24, 25, 29, 30, 31, 32, 33, 34, 35, 38, 39, 41, 42, 44, 45] },
+    { key: 'team', label: 'Team', ids: [3, 8, 9, 23, 24, 25, 29, 30, 31, 32, 33, 34, 35, 38, 39, 41, 42, 44, 45, 48] },
     { key: 'media', label: 'Media', ids: [3, 4, 46] },
     { key: 'award', label: 'Award', ids: [9, 30, 35, 39, 41, 45] },
     { key: 'outreach', label: 'Outreach', ids: [5, 17, 46] },

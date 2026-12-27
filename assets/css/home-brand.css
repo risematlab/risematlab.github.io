@@ -75,15 +75,6 @@
   margin-bottom: clamp(24px, 2.2vw, 30px);
 }
 
-.home-page :is(.home-section-header, .home-community-copy) > .rise-eyebrow {
-  margin: 0 0 6px;
-  font-size: clamp(15px, calc(14px + .16vw), 16px);
-  font-weight: 600;
-  line-height: 1.45;
-  letter-spacing: normal;
-  text-transform: none;
-}
-
 .home-page :is(.home-section-header, .home-community-copy) > .rise-section-title {
   margin: 0;
 }
@@ -147,8 +138,9 @@
     grid-template-columns: minmax(0, 1fr) auto;
   }
 
-  .home-section-header > :is(.rise-eyebrow, .rise-section-title) {
+  .home-section-header > .rise-section-title {
     grid-column: 1;
+    align-self: center;
   }
 
   .home-section-header > .rise-intro {
@@ -157,7 +149,7 @@
 
   .home-section-header > .home-section-link {
     grid-column: 2;
-    grid-row: 2;
+    grid-row: 1;
     align-self: center;
     justify-self: end;
     margin-top: 0;
